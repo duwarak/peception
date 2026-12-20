@@ -2,6 +2,19 @@
 
 Micro-V2P is a laptop-based **proof of concept**, inspired by pedestrian/motorcycle interactions at Broadway Gate G1 in Chennai. It flags when a detected pedestrian is inside a manually configured crossing and a tracked motorcycle is approaching that zone. It is not a road deployment, proven collision predictor, or a validated safety system.
 
+## Real-life application: a school crossing
+
+![Illustrative school crossing with a blocked view; not a street photo or a surveyed map](docs/scene-schematic.svg)
+
+The scenario is inspired by **Broadway / Prakasam Salai near St Gabriel’s School Gate G1**. Parking or loading can block the view of someone approaching the crossing. This is an original, not-to-scale schematic, not a photograph of Gate G1. See [the Chennai sources and what the prototype can actually show](docs/real-world-application.md).
+
+## Where the data and NVIDIA fit
+
+![Two paths: tested pretrained YOLO inference versus a proposed NVIDIA TAO training experiment](docs/inference-vs-tao.svg)
+
+- **Tested:** The public Hanoi clip and staged laptop webcam fed [COCO-pretrained Ultralytics YOLO26n](https://docs.ultralytics.com/models/yolo26/) without training or changing weights. Python converted detections into zone and approach observations; Rust then chose an alert status. No real-positive alert was verified on the unlabelled clip.
+- **Proposed:** Use consented, annotated pedestrian and motorcycle clips to fine-tune a separate model with [NVIDIA TAO](https://docs.nvidia.com/tao/tao-toolkit/latest/text/getting_started.html) on a supported GPU, export ONNX, and compare against YOLO on separate held-out clips. The training footage would have to be sourced and approved; TAO is the toolkit, not the dataset. **No NVIDIA dataset, TAO training, live-road test, or phone validation took place.**
+
 ## How it works
 
 | Step | Implementation | Reason |
