@@ -57,3 +57,7 @@ Code: AGPL-3.0-only. Third-party software, weights and footage retain their own 
 ## Verified laptop run
 
 [See measured timing, detections, and limitations](evidence/windows-smoke.md).
+
+## Real-world application
+
+[See the Chennai school-gate design case, schematic, and evidence limits](docs/real-world-application.md).

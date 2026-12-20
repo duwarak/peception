@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="540" viewBox="0 0 1040 540" role="img" aria-labelledby="title desc">
+<title id="title">Micro-V2P school crossing concept</title><desc id="desc">Abstract, not-to-scale diagram of a person in a crossing zone, an approaching motorcycle, and a parked loading vehicle that can conceal pedestrians. This does not depict an actual road layout.</desc>
+<defs><pattern id="hatch" width="12" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(35)"><rect width="12" height="12" fill="#594330"/><path d="M0 0V12" stroke="#de9f57" stroke-width="3"/></pattern><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#a9d0fc"/></marker></defs>
+<rect width="1040" height="540" rx="24" fill="#13263c"/>
+<g font-family="system-ui, sans-serif"><text x="42" y="52" fill="#78d9c7" font-size="19" font-weight="700">MICRO-V2P · ILLUSTRATIVE CONCEPT</text><text x="42" y="96" fill="white" font-size="34" font-weight="700">A school crossing with a blocked view</text><text x="42" y="130" fill="#c9d7e8" font-size="18">Not to scale · Not a street photograph or a field survey</text>
+<rect x="42" y="168" width="956" height="285" rx="16" fill="#304353"/><rect x="62" y="187" width="916" height="56" rx="8" fill="#566a76"/><text x="84" y="222" fill="white" font-size="19">School-side footpath</text>
+<path d="M62 352H976" stroke="#8093a7" stroke-width="3" stroke-dasharray="20 18"/>
+<rect x="457" y="260" width="171" height="176" rx="10" fill="#244d4d" stroke="#7be2cf" stroke-width="3" stroke-dasharray="10 6"/>
+<rect x="478" y="385" width="129" height="34" rx="8" fill="#13263c"/><text x="542" y="408" text-anchor="middle" fill="#94ead8" font-size="17">Crossing zone</text>
+<g stroke="#e9ffff" stroke-width="6" stroke-linecap="round"><circle cx="542" cy="297" r="9" fill="#e9ffff" stroke="none"/><path d="M542 312v27m-16-17 16-4 16 7m-16 11-13 21m13-21 14 20"/></g>
+<rect x="210" y="255" width="201" height="64" rx="8" fill="url(#hatch)" stroke="#e3a658" stroke-width="2"/><rect x="220" y="265" width="181" height="44" rx="5" fill="#332b2a"/><text x="310" y="293" text-anchor="middle" fill="#ffe0b8" font-size="17">Parked / loading vehicle</text>
+<text x="195" y="341" fill="#ffd7a3" font-size="16">Can block the view</text>
+<path d="M865 381H658" marker-end="url(#arrow)" stroke="#a9d0fc" stroke-width="4"/><text x="865" y="412" text-anchor="end" fill="#d6e9ff" font-size="18">Motorcycle approach</text>
+<text x="42" y="504" fill="#c9d7e8" font-size="18">Advisory only: a hidden person can be missed. “No alert” never means “safe to cross.”</text></g>
+</svg>
