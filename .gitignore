@@ -1,0 +1,12 @@
+.venv/
+.cache/
+target/
+runs/
+local-media/
+__pycache__/
+*.pyc
+*.pt
+*.onnx
+*.engine
+.env
+.env.*

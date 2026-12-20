@@ -1,0 +1,44 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Build Rust rules",
+      "type": "process",
+      "command": "cargo",
+      "args": [
+        "build",
+        "--locked"
+      ],
+      "problemMatcher": [
+        "$rustc"
+      ]
+    },
+    {
+      "label": "Micro-V2P: run sample clip",
+      "type": "process",
+      "dependsOn": "Build Rust rules",
+      "command": "${workspaceFolder}\\.venv\\Scripts\\python.exe",
+      "args": [
+        "app.py",
+        "--source",
+        "local-media/hanoi.webm",
+        "--stride",
+        "3",
+        "--max-frames",
+        "120",
+        "--show"
+      ],
+      "options": {
+        "cwd": "${workspaceFolder}",
+        "env": {
+          "YOLO_CONFIG_DIR": "${workspaceFolder}\\.cache\\ultralytics"
+        }
+      },
+      "problemMatcher": [],
+      "presentation": {
+        "reveal": "always",
+        "panel": "dedicated"
+      }
+    }
+  ]
+}
